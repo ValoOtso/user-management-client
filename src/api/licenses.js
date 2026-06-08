@@ -7,7 +7,7 @@ export const getLicenses = async () => {
 
   console.log("TOKEN:", token);
 
-  const response = await axios.get(`${API}/users/licenses/`, {
+  const response = await axios.get(`${API}/licenses/`, {
     headers: {
       Authorization: `Bearer ${token}`,
     },
